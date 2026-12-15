@@ -1,0 +1,9 @@
+# dedupe-contacts-lite
+
+> Remove duplicate contacts from CSV or JSON. Handles Gmail dots, phone formats and shared inboxes like info@, and says why each row was merged. Offline, no dependencies.
+
+- Install: pip install git+https://github.com/tidybytetools/dedupe-contacts-lite
+- Command: dedupe-contacts-lite --help
+- Exit codes: 0 ok, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/dataset-merge-dedupe
+- License: MIT

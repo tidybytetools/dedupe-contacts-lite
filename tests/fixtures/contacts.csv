@@ -1,0 +1,293 @@
+rid,first_name,last_name,email,phone,company,signup_date
+r0000,JUNE,ITO,june.ito@globex.com,718-770-4867 ext. 12,Globex,"Monday, December 07, 2026"
+r0001,Ana,Diaz,Ana.Diaz@Gmail.Com,1-512-422-6781,Stark Supply,2026/02/12
+r0002,Chloe,Ito,chloe.ito@initech.com,(646) 688-3178,Hooli,"Aug 06, 2026"
+r0003,Kofi,Hughes,kofi.hughes@gmail.com,(718) 404-1516,Vandelay Imports,"Aug 28, 2026"
+r0004,Ana,Novak,ana.novak@globex.com,917.556.5613,Umbrella Labs,10/11/26
+r0005,Dev,Jones,dev.jones@vandelay.com,(808) 456-1745,Globex,6/13/26
+r0006,Zoe,Adams,zoe.adams@gmail.com,512-832-3940 ext. 12,Acme Corp,10/04/2026
+r0007,Hana,Patel,HANA.PATEL@VANDELAY.COM,1-808-868-1257,Acme Corp,"Thursday, December 03, 2026"
+r0008,Zoe,Silva,zoe.silva@stark.com,917-319-5379 ext. 12,Wayne Freight,01 July 2026
+r0009,Rosa,Ito,ROSA.ITO@GMAIL.COM,718.408.4258,Globex,"Apr 04, 2026"
+r0010,Ana,Moreau,  ana.moreau@hooli.com ,+1 917 363 8885,Hooli,"Feb 16, 2026"
+r0011,José,Rossi,jos.rossi@initech.com,917.938.8739,Acme Corp,"Thursday, December 10, 2026"
+r0012,José,Adams,jos.adams@hooli.com,+1 646 926 7131,Umbrella Labs,2026/08/02
+r0013,René,Jones,ren.jones@wayne.com,+1 917 537 4589,Wayne Freight,11/26/2026
+r0014,Yara,Brown,yara.brown@gmail.com,+1 917 671 2975,Vandelay Imports,2026-08-11
+r0015,Dev,Okafor,info@globex.com,9177238305,Globex,2026/01/28
+r0016,Sam,Okafor,sam.okafor@hooli.com,6468802814,Umbrella Labs,2026-11-19
+r0017,Yara,Okafor,Yara.Okafor@Wayne.Com,(415) 897-9204,Globex,"Friday, April 10, 2026"
+r0018,Dev,Quist,dev.quist@gmail.com,+14158853417,Umbrella Labs,"Apr 08, 2026"
+r0019,CHLOE,DIAZ,chloe.diaz@globex.com,+1 718 664 0316,Hooli,6/5/26
+r0020,Uma,Fischer,uma.fischer@stark.com,1-415-370-2852,Acme Corp,"Apr 12, 2026"
+r0021,Zoë,Patel,ZO.PATEL@GMAIL.COM,+19173157367,Globex,"Oct 15, 2026"
+r0022,Gus,Garcia,gus.garcia@globex.com,773.576.1638,Wayne Freight,04 March 2026
+r0023,YARA,OKAFOR,yara.okafor@wayne.com,+1 415 897 9204,Globex,04/10/2026
+r0024,Quinn,Quist,  quinn.quist@hooli.com ,917-921-0687 ext. 12,Wayne Freight,2026-02-01
+r0025,Tara,Quist,tara.quist@gmail.com,+12129709015,Initech,11 January 2026
+r0026,José,Fischer,jos.fischer@gmail.com,3122116573,Globex,"Sunday, March 08, 2026"
+r0027,Gus,Rossi,gus.rossi@wayne.com,(646) 352-1708,Acme Corp,2026-05-21
+r0028,Zoë,Patel,zo.patel@gmail.com,917.315.7367,Globex,10/15/26
+r0029,Quinn,Brown,quinn.brown@gmail.com,+1 773 594 3438,Umbrella Labs,"Sunday, March 01, 2026"
+r0030,Zoe,Fischer,  zoe.fischer@initech.com ,(415) 319-9305,Umbrella Labs,"Aug 11, 2026"
+r0031,Chloe,Okafor,Chloe.Okafor@Initech.Com,+18087931069,Wayne Freight,2026/10/01
+r0032,Dev,Ito,dev.ito@initech.com,8087047338,Globex,18 June 2026
+r0033,DEV,BROWN,dev.brown@vandelay.com,1-773-712-9598,Hooli,10/11/26
+r0034,Gus,Fischer,gus.fischer@initech.com,+18086329599,Stark Supply,26 August 2026
+r0035,Marco,Moreau,marco.moreau@umbrella.com,1-646-651-9331,Hooli,2026-09-13
+r0036,Pia,Fischer,pia.fischer@vandelay.com,4156553351,Initech,"Nov 13, 2026"
+r0037,Zoë,Rossi,zo.rossi@stark.com,+1 808 762 3560,Hooli,2026-02-14
+r0038,Nia,Jones,nia.jones@gmail.com,1-312-555-5330,Vandelay Imports,2026-05-07
+r0039,Xavi,Novak,xavi.novak@globex.com,1-808-938-7980,Vandelay Imports,04 July 2026
+r0040,Ben,Chen,ben.chen@wayne.com,(917) 483-7143,Wayne Freight,"May 08, 2026"
+r0041,June,Ito,june.ito@globex.com,+1 718 770 4867,Globex,12/07/2026
+r0042,Zoë,Lopez,zo.lopez@hooli.com,(512) 385-1350,Acme Corp,10/5/26
+r0043,Lena,Diaz,lena.diaz@initech.com,(312) 448-2073,Stark Supply,4/19/26
+r0044,Lena,Brown,lenabrown@gmail.com,2124064684,Vandelay Imports,11 November 2026
+r0045,RENÉ,SILVA,ren.silva@umbrella.com,+1 512 969 5590,Vandelay Imports,01/28/2026
+r0046,Omar,Novak,omar.novak@wayne.com,617-929-9383 ext. 12,Umbrella Labs,05/07/2026
+r0047,Søren,Ito,sren.ito@gmail.com,(415) 981-8546,Wayne Freight,06 March 2026
+r0048,José,Rossi,JOS.ROSSI@INITECH.COM,(917) 938-8739,Acme Corp,"Dec 10, 2026"
+r0049,Omar,Lopez,omar.lopez@initech.com,+18085170271,Globex,08 June 2026
+r0050,Ben,Lopez,Ben.Lopez@Umbrella.Com,6463933443,Vandelay Imports,2026-02-04
+r0051,Xavi,Khan,  xavi.khan@initech.com ,+12126750118,Vandelay Imports,10/25/26
+r0052,Zoe,Adams,zoe.adams@acme.com,5122923881,Initech,2026-07-18
+r0053,Ben,Quist,ben.quist@globex.com,(773) 251-2228,Vandelay Imports,06 August 2026
+r0054,Chloe,Diaz,chloe.diaz@globex.com,1-718-664-0316,Hooli,6/5/26
+r0055,Zoë,Diaz,ZO.DIAZ@INITECH.COM,808-542-4728 ext. 12,Stark Supply,2026-02-09
+r0056,Wen,Quist,wen.quist+news@gmail.com,8089448164,Wayne Freight,11/02/2026
+r0057,Vik,Adams,vik.adams@acme.com,(718) 992-5324,Umbrella Labs,"Jun 03, 2026"
+r0058,Ana,Diaz,ana.diaz@gmail.com,(512) 422-6781,Stark Supply,2026/02/12
+r0059,José,Rossi,JOS.ROSSI@INITECH.COM,(917) 938-8739,Acme Corp,12/10/26
+r0060,Wen,Quist,  wen.quist@gmail.com ,808-944-8164 ext. 12,Wayne Freight,11/02/2026
+r0061,Pia,Moreau,pia.moreau+news@gmail.com,212.905.2017,Vandelay Imports,2026/02/03
+r0062,Chloe,Okafor,chloe.okafor@gmail.com,312-863-7354 ext. 12,Initech,"Sunday, October 04, 2026"
+r0063,Chloe,Diaz,chloe.diaz@globex.com,+17186640316,Hooli,"Friday, June 05, 2026"
+r0064,Zoë,Patel,Zo.Patel@Gmail.Com,(917) 315-7367,Globex,"Oct 15, 2026"
+r0065,Zoë,Rossi,ZO.ROSSI@STARK.COM,1-808-762-3560,Hooli,"Saturday, February 14, 2026"
+r0066,José,Garcia,  jos.garcia@stark.com ,1-512-471-9753,Vandelay Imports,"Aug 06, 2026"
+r0067,Nia,Silva,nia.silva@gmail.com,+16468806903,Globex,07/08/2026
+r0068,Pia,Ito,pia.ito@gmail.com,718.827.0804,Umbrella Labs,"Wednesday, August 19, 2026"
+r0069,Kofi,Moreau,kofi.moreau@vandelay.com,6176778893,Initech,2026/03/20
+r0070,JOSÉ,ADAMS,jos.adams@hooli.com,+1 646 926 7131,Umbrella Labs,2026-08-02
+r0071,Sam,Moreau,sam.moreau@gmail.com,(617) 982-1280,Vandelay Imports,2026-09-27
+r0072,Lena,Brown,lena.brown@stark.com,4157873389,Hooli,"Wednesday, May 27, 2026"
+r0073,SØREN,GARCIA,sren.garcia@wayne.com,212-764-1673 ext. 12,Acme Corp,6/9/26
+r0074,Quinn,Chen,quinn.chen@gmail.com,1-808-943-3749,Wayne Freight,2026-02-11
+r0075,Omar,Fischer,Omar.Fischer@Initech.Com,4156492220,Wayne Freight,9/8/26
+r0076,José,Moreau,jos.moreau@initech.com,+1 773 471 4733,Wayne Freight,01/17/2026
+r0077,Wen,Garcia,wen.garcia@hooli.com,212-267-4635 ext. 12,Initech,"Jul 18, 2026"
+r0078,Tara,Diaz,info@initech.com,646.274.5788,Initech,13 June 2026
+r0079,June,Tanaka,  june.tanaka@wayne.com ,+16175726545,Acme Corp,2026-07-15
+r0080,ZOE,ADAMS,zoe.adams@acme.com,+15122923881,Initech,"Saturday, July 18, 2026"
+r0081,Kofi,Jones,kofi.jones@vandelay.com,+12127552069,Vandelay Imports,03/19/2026
+r0082,Quinn,Quist,quinn.quist@gmail.com,617.731.6754,Stark Supply,"Tuesday, October 20, 2026"
+r0083,Vik,Garcia,vik.garcia@gmail.com,(773) 493-3239,Stark Supply,2026-07-11
+r0084,Elif,Jones,elif.jones@initech.com,617-757-7669 ext. 12,Stark Supply,"Friday, October 16, 2026"
+r0085,Gus,Moreau,gus.moreau@wayne.com,8089041336,Umbrella Labs,11/24/26
+r0086,GUS,ROSSI,gus.rossi@wayne.com,1-646-352-1708,Acme Corp,"May 21, 2026"
+r0087,Wen,Fischer,info@globex.com,1-773-959-4685,Globex,2026-07-02
+r0088,Xavi,Novak,Xavi.Novak@Globex.Com,+1 808 938 7980,Vandelay Imports,2026/07/04
+r0089,Chloe,Evans,chloe.evans@gmail.com,617.274.1995,Vandelay Imports,"Friday, September 25, 2026"
+r0090,Gus,Hughes,gus.hughes@vandelay.com,512-291-5630 ext. 12,Acme Corp,2/9/26
+r0091,CHLOE,EVANS,chloe.evans@gmail.com,+16172741995,Vandelay Imports,09/25/2026
+r0092,Ben,Lopez,  ben.lopez@umbrella.com ,1-646-393-3443,Vandelay Imports,2/4/26
+r0093,Gus,Adams,gus.adams@hooli.com,+1 646 882 2023,Globex,"Jul 22, 2026"
+r0094,Xavi,Khan,xavi.khan@initech.com,+12126750118,Vandelay Imports,"Oct 25, 2026"
+r0095,José,Silva,  jos.silva@gmail.com ,+17738460053,Hooli,07/23/2026
+r0096,KOFI,HUGHES,kofi.hughes@gmail.com,1-718-404-1516,Vandelay Imports,8/28/26
+r0097,José,Evans,JOS.EVANS@GMAIL.COM,+1 808 861 4552,Acme Corp,22 April 2026
+r0098,José,Okafor,jos.okafor@stark.com,+1 808 732 0215,Umbrella Labs,2026/06/08
+r0099,Zoë,Diaz,zo.diaz@initech.com,7184694837,Wayne Freight,03/05/2026
+r0100,Nia,Hughes,nia.hughes@gmail.com,512.761.6204,Hooli,09/25/2026
+r0101,Sam,Novak,sam.novak@vandelay.com,+1 808 789 2084,Hooli,10 February 2026
+r0102,Pia,Fischer,pia.fischer@vandelay.com,+1 415 655 3351,Initech,2026/11/13
+r0103,Marco,Hughes,marco.hughes@wayne.com,1-917-499-1654,Umbrella Labs,2026-08-17
+r0104,Chloe,Okafor,chloe.okafor@initech.com,808-793-1069 ext. 12,Wayne Freight,"Oct 01, 2026"
+r0105,José,Silva,jos.silva@gmail.com,1-773-846-0053,Hooli,2026-07-23
+r0106,Hana,Khan,info@acme.com,+1 212 835 4692,Acme Corp,"Thursday, January 01, 2026"
+r0107,Rosa,Chen,rosa.chen@gmail.com,+15123872273,Vandelay Imports,"Nov 20, 2026"
+r0108,Zoë,Diaz,zo.diaz@initech.com,(808) 542-4728,Stark Supply,2026-02-09
+r0109,Kofi,Moreau,kofi.moreau@vandelay.com,(617) 677-8893,Initech,20 March 2026
+r0110,Dev,Quist,dev.quist@gmail.com,415.885.3417,Umbrella Labs,"Wednesday, April 08, 2026"
+r0111,June,Tanaka,june.tanaka@wayne.com,617-572-6545 ext. 12,Acme Corp,"Jul 15, 2026"
+r0112,Xavi,Chen,xavi.chen@stark.com,(212) 790-2943,Hooli,2026/11/17
+r0113,Elif,Evans,ELIF.EVANS@WAYNE.COM,7735172901,Wayne Freight,25 November 2026
+r0114,Vik,Adams,vik.adams@acme.com,1-718-992-5324,Umbrella Labs,"Wednesday, June 03, 2026"
+r0115,Dev,Ito,DEV.ITO@INITECH.COM,+18087047338,Globex,06/18/2026
+r0116,YARA,SILVA,yara.silva@gmail.com,3126328437,Hooli,5/21/26
+r0117,Marco,Okafor,MARCO.OKAFOR@WAYNE.COM,617.224.8016,Initech,2026-02-07
+r0118,Zoë,Novak,zo.novak@gmail.com,+16178133795,Initech,14 September 2026
+r0119,Hana,Fischer,hana.fischer@wayne.com,312.775.7524,Initech,2026/01/14
+r0120,Nia,Chen,nia.chen@umbrella.com,+1 917 686 8141,Stark Supply,"Mar 19, 2026"
+r0121,Pia,Moreau,pia.moreau@gmail.com,212-905-2017 ext. 12,Vandelay Imports,2026-02-03
+r0122,Yara,Brown,YARA.BROWN@GMAIL.COM,9176712975,Vandelay Imports,"Tuesday, August 11, 2026"
+r0123,Zoe,Adams,  zoe.adams@gmail.com ,5128323940,Acme Corp,"Sunday, October 04, 2026"
+r0124,ELIF,BROWN,elif.brown@stark.com,+12126398943,Initech,03 February 2026
+r0125,Lena,Ito,lena.ito@globex.com,1-808-749-3779,Wayne Freight,01/01/2026
+r0126,Vik,Adams,VIK.ADAMS@ACME.COM,1-718-992-5324,Umbrella Labs,6/3/26
+r0127,Zoe,Patel,zoe.patel@gmail.com,+12124643644,Globex,2026-02-18
+r0128,Sam,Quist,sam.quist@gmail.com,+12124075665,Stark Supply,"Feb 07, 2026"
+r0129,José,Hughes,jos.hughes@globex.com,1-312-755-0145,Acme Corp,2026-05-21
+r0130,Dev,Jones,dev.jones@vandelay.com,+1 808 456 1745,Globex,6/13/26
+r0131,ZOË,EVANS,zo.evans@hooli.com,(512) 739-8052,Hooli,2026/07/02
+r0132,Gus,Rossi,  gus.rossi@wayne.com ,+1 646 352 1708,Acme Corp,05/21/2026
+r0133,Zoe,Fischer,zoe.fischer@initech.com,1-415-319-9305,Umbrella Labs,"Tuesday, August 11, 2026"
+r0134,Chloe,Rossi,Chloe.Rossi@Wayne.Com,617.960.5446,Stark Supply,"Oct 12, 2026"
+r0135,Zoë,Diaz,Zo.Diaz@Initech.Com,1-718-469-4837,Wayne Freight,"Thursday, March 05, 2026"
+r0136,Quinn,Quist,quinn.quist@hooli.com,(917) 921-0687,Wayne Freight,2026/02/01
+r0137,TARA,NOVAK,tara.novak@stark.com,212.931.5756,Vandelay Imports,7/4/26
+r0138,Pia,Lopez,pia.lopez@umbrella.com,+17182596735,Umbrella Labs,2026/12/26
+r0139,Tara,Novak,tara.novak@stark.com,+1 212 931 5756,Vandelay Imports,"Jul 04, 2026"
+r0140,Ben,Silva,ben.silva@globex.com,808-839-9791 ext. 12,Acme Corp,"Wednesday, February 04, 2026"
+r0141,Ana,Quist,ana.quist@vandelay.com,9176350478,Hooli,"Friday, October 09, 2026"
+r0142,José,Ito,jos.ito@gmail.com,646-381-6016 ext. 12,Wayne Freight,"Tuesday, February 17, 2026"
+r0143,Omar,Novak,omar.novak@globex.com,512-936-3488 ext. 12,Acme Corp,06/19/2026
+r0144,Rosa,Ito,rosa.ito@gmail.com,+1 718 408 4258,Globex,2026-04-04
+r0145,Wen,Ito,wen.ito@hooli.com,1-808-957-7565,Vandelay Imports,"Oct 11, 2026"
+r0146,Kofi,Quist,kofi.quist@gmail.com,+1 646 245 8693,Hooli,11/28/26
+r0147,Rosa,Diaz,rosa.diaz@gmail.com,(718) 640-0907,Initech,"Friday, December 25, 2026"
+r0148,Femi,Novak,femi.novak@gmail.com,9179634997,Wayne Freight,2026/09/17
+r0149,Wen,Diaz,wendiaz@gmail.com,+1 312 460 8661,Hooli,07 January 2026
+r0150,José,Evans,jos.evans@gmail.com,1-808-861-4552,Acme Corp,4/22/26
+r0151,Søren,Brown,  sren.brown@umbrella.com ,5129327694,Vandelay Imports,04 July 2026
+r0152,KOFI,MOREAU,kofi.moreau@vandelay.com,(617) 677-8893,Initech,2026-03-20
+r0153,Omar,Ito,omar.ito@gmail.com,+1 415 511 9389,Wayne Freight,2026-10-14
+r0154,Rosa,Ito,rosa.ito@acme.com,+17736252513,Vandelay Imports,07/25/2026
+r0155,Vik,Chen,vik.chen@gmail.com,5126483322,Hooli,2026-06-19
+r0156,TARA,NOVAK,tara.novak@stark.com,1-212-931-5756,Vandelay Imports,2026/07/04
+r0157,Xavi,Chen,xavi.chen@stark.com,+1 212 790 2943,Hooli,"Tuesday, November 17, 2026"
+r0158,Tara,Diaz,info@umbrella.com,646.791.5394,Umbrella Labs,"Tuesday, May 05, 2026"
+r0159,Dev,Moreau,  dev.moreau@vandelay.com ,+17182149816,Vandelay Imports,2026-05-02
+r0160,Vik,Adams,vik.adams@gmail.com,+1 212 503 2698,Stark Supply,2026-04-24
+r0161,Xavi,Lopez,xavi.lopez@vandelay.com,9177896202,Globex,2026/01/19
+r0162,Wen,Brown,wen.brown@globex.com,+1 917 202 2691,Stark Supply,"Sep 03, 2026"
+r0163,José,Hughes,Jos.Hughes@Vandelay.Com,6175178972,Initech,9/1/26
+r0164,Xavi,Patel,info@initech.com,415.534.6049,Initech,2026-12-20
+r0165,Xavi,Garcia,xavi.garcia@gmail.com,(773) 997-2135,Globex,"Dec 19, 2026"
+r0166,Ivan,Diaz,ivan.diaz@gmail.com,+1 646 458 7547,Acme Corp,2026-06-10
+r0167,PIA,LOPEZ,pia.lopez@umbrella.com,7182596735,Umbrella Labs,12/26/26
+r0168,Kofi,Garcia,kofi.garcia@stark.com,(646) 293-5061,Stark Supply,17 January 2026
+r0169,Uma,Ito,uma.ito@gmail.com,512-623-7663 ext. 12,Initech,03/27/2026
+r0170,Wen,Quist,wen.quist@gmail.com,+1 808 944 8164,Wayne Freight,"Nov 02, 2026"
+r0171,José,Hughes,jos.hughes@vandelay.com,617-517-8972 ext. 12,Initech,"Tuesday, September 01, 2026"
+r0172,Marco,Lopez,marco.lopez@globex.com,(808) 777-7485,Globex,2026/09/18
+r0173,Søren,Garcia,sren.garcia@wayne.com,212-764-1673 ext. 12,Acme Corp,6/9/26
+r0174,Gus,Moreau,gus.moreau@wayne.com,808-904-1336 ext. 12,Umbrella Labs,11/24/2026
+r0175,Lena,Diaz,  lena.diaz@initech.com ,(312) 448-2073,Stark Supply,2026/04/19
+r0176,Wen,Ito,WEN.ITO@HOOLI.COM,+18089577565,Vandelay Imports,2026/10/11
+r0177,Lena,Brown,  lena.brown@gmail.com ,212.406.4684,Vandelay Imports,11 November 2026
+r0178,Femi,Novak,  femi.novak@gmail.com ,1-917-963-4997,Wayne Freight,"Sep 17, 2026"
+r0179,Dev,Brown,dev.brown@vandelay.com,7737129598,Hooli,"Oct 11, 2026"
+r0180,José,Evans,  jos.evans@gmail.com ,8088614552,Acme Corp,"Wednesday, April 22, 2026"
+r0181,Omar,Fischer,omar.fischer@initech.com,415-649-2220 ext. 12,Wayne Freight,"Sep 08, 2026"
+r0182,Søren,Evans,sren.evans@gmail.com,6173304058,Umbrella Labs,"Jan 07, 2026"
+r0183,Uma,Novak,uma.novak@gmail.com,212.362.5323,Acme Corp,2026-12-13
+r0184,OMAR,ITO,omar.ito@gmail.com,415-511-9389 ext. 12,Wayne Freight,"Wednesday, October 14, 2026"
+r0185,Kofi,Hughes,kofi.hughes@gmail.com,7184041516,Vandelay Imports,2026/08/28
+r0186,Kofi,Jones,kofi.jones@vandelay.com,+12127552069,Vandelay Imports,2026/03/19
+r0187,Zoë,Lopez,zo.lopez@umbrella.com,2123255017,Acme Corp,2026-05-11
+r0188,Ben,Silva,Ben.Silva@Globex.Com,1-808-839-9791,Acme Corp,2026-02-04
+r0189,Pia,Ito,Pia.Ito@Gmail.Com,718.827.0804,Umbrella Labs,2026/08/19
+r0190,Vik,Chen,  vik.chen@gmail.com ,+1 512 648 3322,Hooli,6/19/26
+r0191,Quinn,Novak,info@acme.com,1-617-876-4912,Acme Corp,2026-12-19
+r0192,HANA,FISCHER,hana.fischer@wayne.com,312.775.7524,Initech,1/14/26
+r0193,Xavi,Garcia,xavi.garcia@gmail.com,+17739972135,Globex,12/19/2026
+r0194,Zoe,Adams,  zoe.adams@acme.com ,(512) 292-3881,Initech,"Jul 18, 2026"
+r0195,Yara,Brown,yara.brown@gmail.com,9176712975,Vandelay Imports,8/11/26
+r0196,Xavi,Evans,xavi.evans@gmail.com,+17735772710,Umbrella Labs,8/5/26
+r0197,Yara,Silva,yara.silva@gmail.com,312.632.8437,Hooli,05/21/2026
+r0198,Uma,Khan,uma.khan@acme.com,917-223-2110 ext. 12,Stark Supply,"Wednesday, May 27, 2026"
+r0199,Hana,Quist,info@stark.com,+1 312 247 3533,Stark Supply,"Saturday, July 18, 2026"
+r0200,Marco,Moreau,Marco.Moreau@Umbrella.Com,646-651-9331 ext. 12,Hooli,09/13/2026
+r0201,Xavi,Chen,Xavi.Chen@Stark.Com,+1 212 790 2943,Hooli,2026/11/17
+r0202,Quinn,Quist,quinn.quist@gmail.com,617.731.6754,Stark Supply,10/20/26
+r0203,Hana,Patel,hana.patel@vandelay.com,1-808-868-1257,Acme Corp,"Thursday, December 03, 2026"
+r0204,Wen,Diaz,wen.diaz@gmail.com,312-460-8661 ext. 12,Hooli,"Wednesday, January 07, 2026"
+r0205,José,Garcia,jos.garcia@initech.com,+17186517783,Hooli,"Wednesday, March 25, 2026"
+r0206,UMA,KHAN,uma.khan@acme.com,+19172232110,Stark Supply,5/27/26
+r0207,Quinn,Rossi,quinn.rossi@wayne.com,617.840.8086,Vandelay Imports,"Friday, January 16, 2026"
+r0208,Wen,Garcia,wen.garcia@hooli.com,+1 212 267 4635,Initech,2026-07-18
+r0209,Uma,Fischer,  uma.fischer@stark.com ,+1 415 370 2852,Acme Corp,12 April 2026
+r0210,Ben,Diaz,ben.diaz@acme.com,917-970-2399 ext. 12,Hooli,2026/03/18
+r0211,Hana,Fischer,Hana.Fischer@Wayne.Com,312-775-7524 ext. 12,Initech,01/14/2026
+r0212,Hana,Patel,hana.patel@vandelay.com,+1 808 868 1257,Acme Corp,03 December 2026
+r0213,Ivan,Patel,ivan.patel@gmail.com,3124006507,Globex,2026-06-11
+r0214,Gus,Tanaka,gus.tanaka@initech.com,(617) 856-4126,Umbrella Labs,2026-06-27
+r0215,Rosa,Quist,rosa.quist@gmail.com,1-718-454-4280,Wayne Freight,"May 20, 2026"
+r0216,Nia,Adams,nia.adams@gmail.com,+19177389018,Stark Supply,2026-11-21
+r0217,IVAN,DIAZ,ivan.diaz@gmail.com,6464587547,Acme Corp,06/10/2026
+r0218,Ivan,Khan,info@stark.com,+1 617 209 8738,Stark Supply,23 May 2026
+r0219,Wen,Ito,  wen.ito@hooli.com ,+1 808 957 7565,Vandelay Imports,"Sunday, October 11, 2026"
+r0220,Elif,Quist,elif.quist@initech.com,(808) 835-4360,Globex,4/4/26
+r0221,QUINN,BROWN,quinn.brown@gmail.com,773.594.3438,Umbrella Labs,2026/03/01
+r0222,Lena,Brown,lena.brown@gmail.com,1-212-406-4684,Vandelay Imports,11/11/26
+r0223,Femi,Adams,info@umbrella.com,1-917-359-8895,Umbrella Labs,"Friday, December 11, 2026"
+r0224,Marco,Lopez,Marco.Lopez@Globex.Com,8087777485,Globex,"Sep 18, 2026"
+r0225,Tara,Ito,  tara.ito@gmail.com ,+19174542435,Stark Supply,4/4/26
+r0226,Elif,Evans,elif.evans@wayne.com,+17735172901,Wayne Freight,25 November 2026
+r0227,Søren,Brown,sren.brown@umbrella.com,512.932.7694,Vandelay Imports,07/04/2026
+r0228,Lena,Rossi,lena.rossi@wayne.com,773.617.1152,Stark Supply,11/3/26
+r0229,Zoe,Adams,zoe.adams@gmail.com,5128323940,Acme Corp,2026-10-04
+r0230,Nia,Chen,  nia.chen@umbrella.com ,917-686-8141 ext. 12,Stark Supply,19 March 2026
+r0231,Pia,Garcia,pia.garcia@gmail.com,1-212-637-2243,Vandelay Imports,2026-12-20
+r0232,Zoe,Silva,zoe.silva@stark.com,(917) 319-5379,Wayne Freight,01 July 2026
+r0233,Zoe,Tanaka,  zoe.tanaka@wayne.com ,617.634.9995,Globex,"Saturday, April 25, 2026"
+r0234,Chloe,Rossi,chloe.rossi@wayne.com,+16179605446,Stark Supply,2026-10-12
+r0235,Omar,Chen,omar.chen@gmail.com,+12122616751,Globex,7/8/26
+r0236,SAM,QUIST,sam.quist@gmail.com,212.407.5665,Stark Supply,"Saturday, February 07, 2026"
+r0237,Ben,Diaz,ben.diaz@acme.com,+1 917 970 2399,Hooli,3/18/26
+r0238,Omar,Ito,  omar.ito@gmail.com ,1-415-511-9389,Wayne Freight,2026-10-14
+r0239,Wen,Brown,wen.brown@globex.com,917-202-2691 ext. 12,Stark Supply,03 September 2026
+r0240,Yara,Okafor,yara.okafor@wayne.com,1-415-897-9204,Globex,2026/04/10
+r0241,Zoë,Evans,zo.evans@hooli.com,1-512-739-8052,Hooli,"Jul 02, 2026"
+r0242,Gus,Moreau,gus.moreau@hooli.com,1-512-859-0207,Vandelay Imports,"Friday, November 13, 2026"
+r0243,Elif,Patel,elif.patel@globex.com,5124393753,Acme Corp,"Wednesday, January 28, 2026"
+r0244,Femi,Garcia,femi.garcia@hooli.com,+1 415 646 1096,Initech,2026-09-11
+r0245,Zoe,Tanaka,zoe.tanaka@wayne.com,6176349995,Globex,04/25/2026
+r0246,Elif,Patel,Elif.Patel@Globex.Com,+15124393753,Acme Corp,01/28/2026
+r0247,Zoë,Evans,  zo.evans@hooli.com ,512-739-8052 ext. 12,Hooli,7/2/26
+r0248,Sam,Quist,sam.quist@gmail.com,+1 212 407 5665,Stark Supply,02/07/2026
+r0249,Pia,Moreau,PIA.MOREAU@GMAIL.COM,+12129052017,Vandelay Imports,"Feb 03, 2026"
+r0250,Omar,Brown,omar.brown@hooli.com,(773) 303-6502,Wayne Freight,"Apr 08, 2026"
+r0251,Elif,Patel,  elif.patel@globex.com ,+15124393753,Acme Corp,"Wednesday, January 28, 2026"
+r0252,Dev,Moreau,dev.moreau@vandelay.com,+1 718 214 9816,Vandelay Imports,05/02/2026
+r0253,Ben,Lopez,ben.lopez@umbrella.com,+1 646 393 3443,Vandelay Imports,04 February 2026
+r0254,René,Silva,ren.silva@umbrella.com,512.969.5590,Vandelay Imports,"Jan 28, 2026"
+r0255,QUINN,QUIST,quinn.quist@gmail.com,6177316754,Stark Supply,10/20/26
+r0256,Uma,Quist,uma.quist@gmail.com,(212) 825-3629,Wayne Freight,"Jan 01, 2026"
+r0257,Tara,Ito,tara.ito@gmail.com,+19174542435,Stark Supply,04 April 2026
+r0258,Marco,Okafor,MARCO.OKAFOR@WAYNE.COM,1-617-224-8016,Initech,2026/02/07
+r0259,Vik,Okafor,vik.okafor@wayne.com,+17183281127,Stark Supply,"Sep 04, 2026"
+r0260,Rosa,Adams,rosa.adams@acme.com,+1 917 984 4960,Vandelay Imports,12/25/2026
+r0261,Rosa,Ito,Rosa.Ito@Gmail.Com,1-718-408-4258,Globex,4/4/26
+r0262,Søren,Diaz,sren.diaz@initech.com,3125952091,Umbrella Labs,"Mar 07, 2026"
+r0263,Rosa,Quist,Rosa.Quist@Gmail.Com,+17184544280,Wayne Freight,5/20/26
+r0264,Marco,Okafor,marco.okafor@wayne.com,+16172248016,Initech,07 February 2026
+r0265,Søren,Brown,sren.brown@umbrella.com,1-512-932-7694,Vandelay Imports,2026-07-04
+r0266,Tara,Tanaka,tara.tanaka@gmail.com,+1 617 252 0409,Stark Supply,2026-09-27
+r0267,José,Garcia,  jos.garcia@stark.com ,1-512-471-9753,Vandelay Imports,08/06/2026
+r0268,José,Fischer,  jos.fischer@gmail.com ,+1 312 211 6573,Globex,03/08/2026
+r0269,Pia,Khan,pia.khan@gmail.com,6469610762,Initech,01/06/2026
+r0270,Zoë,Rossi,zo.rossi@stark.com,+18087623560,Hooli,"Saturday, February 14, 2026"
+r0271,Pia,Ito,pia.ito@gmail.com,+1 718 827 0804,Umbrella Labs,08/19/2026
+r0272,Zoe,Silva,zoe.silva@stark.com,917-319-5379 ext. 12,Wayne Freight,07/01/2026
+r0273,Xavi,Garcia,  xavi.garcia@gmail.com ,773-997-2135 ext. 12,Globex,12/19/2026
+r0274,Yara,Khan,yara.khan@vandelay.com,646-826-5633 ext. 12,Acme Corp,08/16/2026
+r0275,LENA,DIAZ,lena.diaz@initech.com,1-312-448-2073,Stark Supply,04/19/2026
+r0276,Ben,Quist,ben.quist@globex.com,+17732512228,Vandelay Imports,2026/08/06
+r0277,Ana,Moreau,ana.moreau@hooli.com,+19173638885,Hooli,2/16/26
+r0278,ANA,DIAZ,ana.diaz@gmail.com,512-422-6781 ext. 12,Stark Supply,"Feb 12, 2026"
+r0279,José,Garcia,jos.garcia@stark.com,(512) 471-9753,Vandelay Imports,"Thursday, August 06, 2026"
+r0280,Gus,Moreau,GUS.MOREAU@WAYNE.COM,(808) 904-1336,Umbrella Labs,2026/11/24
+r0281,Elif,Brown,elif.brown@stark.com,1-212-639-8943,Initech,03 February 2026
+r0282,June,Ito,JUNE.ITO@GLOBEX.COM,718-770-4867 ext. 12,Globex,12/7/26
+r0283,Pia,Khan,Pia.Khan@Gmail.Com,646-961-0762 ext. 12,Initech,2026/01/06
+r0284,Chloe,Okafor,chloe.okafor@gmail.com,3128637354,Initech,04 October 2026
+r0285,Zoë,Lopez,Zo.Lopez@Hooli.Com,+15123851350,Acme Corp,2026-10-05
+r0286,KOFI,JONES,kofi.jones@vandelay.com,212-755-2069 ext. 12,Vandelay Imports,"Mar 19, 2026"
+r0287,Pia,Garcia,pia.garcia@gmail.com,1-212-637-2243,Vandelay Imports,"Dec 20, 2026"
+r0288,IVAN,DIAZ,ivan.diaz@gmail.com,(646) 458-7547,Acme Corp,2026/06/10
+r0289,Zoë,Diaz,zo.diaz@initech.com,(718) 469-4837,Wayne Freight,2026-03-05
+r0290,José,Silva,jos.silva@gmail.com,1-773-846-0053,Hooli,"Thursday, July 23, 2026"
+r0291,RENÉ,JONES,ren.jones@wayne.com,(917) 537-4589,Wayne Freight,"Thursday, November 26, 2026"

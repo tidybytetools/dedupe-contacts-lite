@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dedupe-contacts-lite"
+version = "1.0.0"
+description = "Remove duplicate contacts from CSV or JSON. Handles Gmail dots, phone formats and shared inboxes like info@, and says why each row was merged. Offline."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Tidy Byte Tools"}]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["dedupe", "deduplicate", "contacts", "csv", "email", "gmail", "e164", "phone", "crm", "data-cleaning", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+phones = ["phonenumbers>=8.13"]
+
+[project.urls]
+Homepage = "https://github.com/tidybytetools/dedupe-contacts-lite"
+Source = "https://github.com/tidybytetools/dedupe-contacts-lite"
+Issues = "https://github.com/tidybytetools/dedupe-contacts-lite/issues"
+Changelog = "https://github.com/tidybytetools/dedupe-contacts-lite/blob/main/CHANGELOG.md"
+Apify = "https://apify.com/tidybytetools/dataset-merge-dedupe"
+
+[project.scripts]
+dedupe-contacts-lite = "dedupe_contacts_lite:main"
+
+[tool.setuptools]
+py-modules = ["dedupe_contacts_lite"]
