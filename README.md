@@ -105,6 +105,14 @@ The one left over is by design: two different people with the same name and the 
 python -m unittest discover -s tests -v
 ```
 
+## Benchmark
+
+- On 292 contact rows (160 real people): dedupe-contacts-lite leaves 0 duplicates and wrongly merges 1 pair. recordlinkage: 0 left, 1 wrong merge (a tie). pandas with lowercased emails: 4 left, 6 wrong merges.
+
+![Benchmark chart](https://tidybytetools.com/benchmarks/charts/dedupe-left.png)
+
+All numbers, charts, losses and how to rerun it: [tidybytetools.com/benchmarks](https://tidybytetools.com/benchmarks/). Benchmark run: 2026-12-21 17:01 UTC.
+
 ## Links
 
 - [Apify cloud version](https://apify.com/tidybytetools/dataset-merge-dedupe?utm_source=github&utm_medium=readme&utm_campaign=dedupe-contacts-lite)

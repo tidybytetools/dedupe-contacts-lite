@@ -2,7 +2,7 @@
 
 These numbers come from our benchmark run of 2026-12-21 17:01 UTC. Every number is taken from results/results.json. Charts and the full comparison: https://tidybytetools.com/benchmarks/
 
-- On 292 contact rows (160 real people): dedupe-contacts-lite leaves 0 duplicates and wrongly merges 1 pair of different people. recordlinkage: 0 left, 1 wrong merge (a tie). pandas with lowercased emails: 4 left, 6 wrong merges.
+- On 292 contact rows (160 real people): dedupe-contacts-lite leaves 0 duplicates and wrongly merges 1 pair. recordlinkage: 0 left, 1 wrong merge (a tie). pandas with lowercased emails: 4 left, 6 wrong merges.
 
 ![dedupe-left](benchmarks/dedupe-left.png)
 
